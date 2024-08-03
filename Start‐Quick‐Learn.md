@@ -13,6 +13,9 @@ await client.UploadFile(localFilePath, remoteFilePath);
 // download the file again
 await client.DownloadFile(remoteFilePath, localFilePath);
 
+// delete the file
+await client.DeleteFile(remoteFilePath);
+
 // disconnect!
 await client.Disconnect();
 ```
