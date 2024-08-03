@@ -13,7 +13,7 @@ await client.UploadFile(localFilePath, remoteFilePath);
 // download the file again
 await client.DownloadFile(remoteFilePath, localFilePath);
 
-// delete the file
+// delete a file
 await client.DeleteFile(remoteFilePath);
 
 // disconnect!
